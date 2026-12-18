@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Admin">
+  <defs>
+    <clipPath id="c"><circle cx="128" cy="128" r="128"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE9C9"/><stop offset="1" stop-color="#F7C98E"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="256" height="256" fill="url(#bg)"/>
+    <!-- rambut belakang -->
+    <path d="M52 122c0-52 32-82 76-82s76 30 76 82c0 44-6 86-14 108H66c-8-22-14-64-14-108z" fill="#2B1A12"/>
+    <!-- badan / baju -->
+    <path d="M30 256c4-46 36-70 98-70s94 24 98 70z" fill="#C8321E"/>
+    <path d="M104 186c6 14 18 22 24 22s18-8 24-22c-10-4-16-6-24-6s-14 2-24 6z" fill="#F2C09A"/>
+    <!-- leher -->
+    <path d="M110 160h36v30c-6 8-30 8-36 0z" fill="#E9B088"/>
+    <!-- wajah -->
+    <ellipse cx="128" cy="116" rx="46" ry="54" fill="#F6CBA6"/>
+    <!-- poni -->
+    <path d="M80 108c2-36 22-52 50-52 30 0 50 18 50 52-14-6-30-24-40-40-8 18-30 36-60 40z" fill="#2B1A12"/>
+    <!-- alis -->
+    <path d="M100 112q8-5 16-1M140 111q8-4 16 1" stroke="#2B1A12" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <!-- mata -->
+    <ellipse cx="108" cy="124" rx="5" ry="6" fill="#2B1A12"/>
+    <ellipse cx="148" cy="124" rx="5" ry="6" fill="#2B1A12"/>
+    <circle cx="110" cy="122" r="1.6" fill="#fff"/><circle cx="150" cy="122" r="1.6" fill="#fff"/>
+    <!-- pipi & senyum -->
+    <ellipse cx="97" cy="143" rx="9" ry="5.5" fill="#F29C8C" opacity=".55"/>
+    <ellipse cx="159" cy="143" rx="9" ry="5.5" fill="#F29C8C" opacity=".55"/>
+    <path d="M114 148q14 14 28 0" stroke="#B3382A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

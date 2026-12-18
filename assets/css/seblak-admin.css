@@ -1,0 +1,211 @@
+/* Penyesuaian tampilan admin Seblak Prasmanan.
+   Dimuat SETELAH seblak-customer.css, sehingga latar halaman, header, sidebar,
+   menu aktif, dan huruf Poppins otomatis sama persis dengan sisi pelanggan.
+   File ini hanya menambah penyesuaian komponen (kartu, kotak ringkasan, tabel, tombol, badge). */
+
+body.seblak-admin {
+    --seblak-red: #C8321E;
+    --seblak-red-dark: #751b16;
+    --seblak-orange: #f39a25;
+    --seblak-ink: #2B1A12;
+    --seblak-bg: #FFF6E9;
+    --seblak-line: #f1dfca;
+    --seblak-muted: #6B5446;
+
+    --bs-body-bg: #FFF6E9;
+    --bs-body-color: #2B1A12;
+    --bs-link-color: #C8321E;
+    --bs-link-color-rgb: 200, 50, 30;
+    --bs-link-hover-color: #751b16;
+    --bs-link-hover-color-rgb: 117, 27, 22;
+    --bs-primary: #C8321E;
+    --bs-primary-rgb: 200, 50, 30;
+    --bs-border-color: #E3CDB5;
+}
+
+/* ---------- Judul halaman & breadcrumb ---------- */
+.seblak-admin .app-content-header h1 {
+    color: var(--seblak-ink);
+    font-weight: 700;
+}
+.seblak-admin .breadcrumb a {
+    color: var(--seblak-red);
+    text-decoration: none;
+    font-weight: 600;
+}
+.seblak-admin .breadcrumb-item.active,
+.seblak-admin .breadcrumb-item + .breadcrumb-item::before {
+    color: var(--seblak-muted);
+}
+
+/* ---------- Kotak ringkasan (small-box) ---------- */
+.seblak-admin .small-box {
+    border-radius: 16px;
+    border: 0;
+    box-shadow: 0 8px 22px rgba(91, 35, 18, .14);
+}
+.seblak-admin .small-box.bg-primary   { background-color: #C8321E !important; color: #fff !important; }  /* pesanan hari ini  */
+.seblak-admin .small-box.bg-success   { background-color: #751b16 !important; color: #fff !important; }  /* penjualan hari ini */
+.seblak-admin .small-box.bg-secondary { background-color: #2B1A12 !important; color: #fff !important; }  /* menunggu diproses  */
+.seblak-admin .small-box.bg-warning   { background-color: #f39a25 !important; color: #2B1A12 !important; } /* sedang dimasak    */
+.seblak-admin .small-box h3,
+.seblak-admin .small-box p {
+    color: inherit !important;
+    font-weight: 700;
+}
+.seblak-admin .small-box p { font-weight: 600; }
+.seblak-admin .small-box .icon,
+.seblak-admin .small-box .small-box-icon { color: rgba(255, 255, 255, .28); }
+.seblak-admin .small-box.bg-warning .icon,
+.seblak-admin .small-box.bg-warning .small-box-icon { color: rgba(43, 26, 18, .25); }
+
+/* ---------- Kartu ---------- */
+.seblak-admin .card {
+    border: 1px solid var(--seblak-line);
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(91, 35, 18, .06);
+    overflow: hidden;
+}
+.seblak-admin .card-header {
+    background: #fff;
+    border-bottom: 1px solid var(--seblak-line);
+    padding: 14px 20px;
+}
+.seblak-admin .card-title,
+.seblak-admin .card-header h3 {
+    color: var(--seblak-ink);
+    font-weight: 700;
+}
+.seblak-admin .card-footer {
+    background: #fffaf3;
+    border-top: 1px solid var(--seblak-line);
+}
+
+/* ---------- Tabel ---------- */
+.seblak-admin .table {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--seblak-ink);
+    --bs-table-border-color: #efdcc6;
+    --bs-table-hover-bg: #fff3e2;
+    --bs-table-hover-color: var(--seblak-ink);
+}
+.seblak-admin .table thead th {
+    background: #fff0df;
+    color: var(--seblak-red-dark);
+    font-weight: 700;
+    border-bottom: 2px solid #e3cdb5;
+}
+
+/* ---------- Tombol ---------- */
+.seblak-admin .btn {
+    border-radius: 999px;
+    font-weight: 600;
+}
+.seblak-admin .btn-primary,
+.seblak-admin .btn-danger {
+    --bs-btn-bg: #C8321E;
+    --bs-btn-border-color: #C8321E;
+    --bs-btn-hover-bg: #751b16;
+    --bs-btn-hover-border-color: #751b16;
+    --bs-btn-active-bg: #751b16;
+    --bs-btn-active-border-color: #751b16;
+    --bs-btn-disabled-bg: #C8321E;
+    --bs-btn-disabled-border-color: #C8321E;
+    --bs-btn-color: #fff;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-color: #fff;
+}
+.seblak-admin .btn-success {
+    --bs-btn-bg: #f39a25;
+    --bs-btn-border-color: #f39a25;
+    --bs-btn-color: #2B1A12;
+    --bs-btn-hover-bg: #d9841a;
+    --bs-btn-hover-border-color: #d9841a;
+    --bs-btn-hover-color: #2B1A12;
+    --bs-btn-active-bg: #d9841a;
+    --bs-btn-active-border-color: #d9841a;
+    --bs-btn-active-color: #2B1A12;
+}
+.seblak-admin .btn-secondary {
+    --bs-btn-bg: #6B5446;
+    --bs-btn-border-color: #6B5446;
+    --bs-btn-hover-bg: #2B1A12;
+    --bs-btn-hover-border-color: #2B1A12;
+    --bs-btn-active-bg: #2B1A12;
+    --bs-btn-active-border-color: #2B1A12;
+    --bs-btn-color: #fff;
+}
+.seblak-admin .btn-warning {
+    --bs-btn-bg: #f39a25;
+    --bs-btn-border-color: #f39a25;
+    --bs-btn-color: #2B1A12;
+    --bs-btn-hover-bg: #d9841a;
+    --bs-btn-hover-border-color: #d9841a;
+    --bs-btn-hover-color: #2B1A12;
+}
+.seblak-admin .btn-outline-secondary {
+    --bs-btn-color: #6B5446;
+    --bs-btn-border-color: #cdb59c;
+    --bs-btn-hover-bg: #6B5446;
+    --bs-btn-hover-border-color: #6B5446;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-bg: #C8321E;
+    --bs-btn-active-border-color: #C8321E;
+    --bs-btn-active-color: #fff;
+}
+.seblak-admin .btn-outline-danger {
+    --bs-btn-color: #C8321E;
+    --bs-btn-border-color: #C8321E;
+    --bs-btn-hover-bg: #C8321E;
+    --bs-btn-hover-border-color: #C8321E;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-active-bg: #751b16;
+    --bs-btn-active-border-color: #751b16;
+}
+
+/* ---------- Badge status (warna senada palet) ---------- */
+.seblak-admin .badge { font-weight: 600; border-radius: 999px; padding: .45em .8em; }
+.seblak-admin .badge.text-bg-secondary { background-color: #8a7067 !important; color: #fff !important; } /* diterima */
+.seblak-admin .badge.text-bg-warning   { background-color: #f39a25 !important; color: #2B1A12 !important; } /* dimasak  */
+.seblak-admin .badge.text-bg-primary   { background-color: #2B1A12 !important; color: #fff !important; } /* siap     */
+.seblak-admin .badge.text-bg-success   { background-color: #4f7a3a !important; color: #fff !important; } /* selesai/lunas */
+.seblak-admin .badge.text-bg-danger    { background-color: #C8321E !important; color: #fff !important; } /* batal/belum bayar */
+
+/* ---------- Formulir ---------- */
+.seblak-admin .form-control,
+.seblak-admin .form-select {
+    border-color: #E3CDB5;
+    border-radius: 10px;
+    background-color: #fffdf9;
+}
+.seblak-admin .form-control:focus,
+.seblak-admin .form-select:focus {
+    border-color: var(--seblak-red);
+    box-shadow: 0 0 0 .2rem rgba(200, 50, 30, .15);
+}
+.seblak-admin .form-check-input:checked {
+    background-color: var(--seblak-red);
+    border-color: var(--seblak-red);
+}
+
+/* ---------- Lencana & notifikasi ---------- */
+.seblak-admin .nav-badge.badge { background-color: var(--seblak-red) !important; color: #fff !important; }
+.seblak-admin .alert-success { background: #eef5e6; border-color: #cfe0bd; color: #3b5a2a; }
+.seblak-admin .alert-danger  { background: #fdecea; border-color: #f2c4bd; color: #751b16; }
+
+/* ---------- Menu pengguna (pojok kanan atas) ---------- */
+.seblak-admin .user-menu .user-image { border: 2px solid #E3CDB5; }
+.seblak-admin .user-menu .user-header,
+.seblak-admin .user-menu .user-header.text-bg-danger {
+    background: var(--seblak-red) !important;
+    color: #fff !important;
+}
+.seblak-admin .dropdown-menu { border: 1px solid var(--seblak-line); border-radius: 14px; }
+
+/* ---------- Header: ikon & tautan ---------- */
+.seblak-admin .app-header .nav-link { color: #51372e; }
+.seblak-admin .app-header .nav-link:hover { color: var(--seblak-red); }
+
+/* ---------- Footer sama dengan pelanggan ---------- */
+.seblak-admin .app-footer { border-top: 1px solid var(--seblak-line); }

@@ -1,0 +1,403 @@
+/* Tampilan khusus dashboard pelanggan Seblak Prasmanan */
+:root {
+    --seblak-red: #C8321E;
+    --seblak-red-dark: #751b16;
+    --seblak-orange: #f39a25;
+    --seblak-cream: #fff5e8;
+    --seblak-ink: #2B1A12;
+    --seblak-bg: #FFF6E9;
+}
+/* Latar halaman pelanggan: krem hangat (seperti rancangan) */
+body,
+body.bg-body-tertiary {
+    background-color: var(--seblak-bg) !important;
+    color: var(--seblak-ink);
+    font-family: "Poppins", "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.app-header {
+    background: #fff !important;
+    border-bottom: 1px solid #E3CDB5;
+}
+/* Sidebar cokelat tua, menu aktif merah */
+.app-sidebar,
+.app-sidebar .sidebar-brand {
+    background-color: #2B1A12 !important;
+}
+.app-sidebar .sidebar-brand {
+    border-bottom: 1px solid rgba(255, 246, 233, .14) !important;
+}
+.app-sidebar .brand-text {
+    font-weight: 700 !important;
+    color: #FFF6E9;
+}
+.app-sidebar .sidebar-menu .nav-link {
+    border-radius: 10px;
+    color: #F3E3CF;
+}
+.app-sidebar .sidebar-menu .nav-link:hover {
+    background: rgba(255, 246, 233, .1) !important;
+    color: #fff;
+}
+.app-sidebar .sidebar-menu .nav-link.active {
+    background: var(--seblak-red) !important;
+    color: #fff !important;
+    font-weight: 600;
+}
+.app-footer {
+    background: transparent !important;
+    color: #6B5446;
+}
+.seblak-customer .app-content {
+    padding-top: 1.25rem;
+    padding-bottom: 2.5rem;
+}
+.seblak-page-wrap {
+    max-width: 1440px;
+}
+/* Banner utama: panel latar merah, teks di kiri, gambar banner di kanan */
+.seblak-hero {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 32px;
+    padding: 34px 40px;
+    overflow: hidden;
+    border-radius: 22px;
+    background: var(--seblak-red);
+    box-shadow: 0 12px 30px rgba(91, 35, 18, .18);
+}
+.seblak-hero-media {
+    min-width: 0;
+}
+.seblak-hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 4px solid var(--seblak-bg);
+    border-radius: 18px;
+    box-shadow: 0 14px 30px rgba(43, 26, 18, .35);
+}
+.seblak-hero-caption {
+    color: #fff;
+}
+.seblak-hero .seblak-eyebrow {
+    color: #FFE2B0;
+}
+/* Tombol di atas latar merah dibuat putih agar terlihat jelas */
+.seblak-hero .seblak-btn-primary {
+    color: var(--seblak-red);
+    background: #fff;
+}
+.seblak-hero .seblak-btn-primary:hover {
+    color: var(--seblak-red);
+    background: var(--seblak-bg);
+}
+.seblak-eyebrow {
+    display: inline-block;
+    margin-bottom: 7px;
+    color: var(--seblak-orange);
+    font-size: .76rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+}
+.seblak-hero-caption h1 {
+    margin: 0 0 8px;
+    color: #fff;
+    font-size: clamp(1.6rem, 3vw, 2.5rem);
+    font-weight: 900;
+}
+.seblak-hero-caption p {
+    margin-bottom: 16px;
+    color: #fff8ef;
+}
+.seblak-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.seblak-btn-primary {
+    border: 0;
+    border-radius: 999px;
+    padding: 10px 20px;
+    color: #fff;
+    background: var(--seblak-red);
+    font-weight: 700;
+}
+.seblak-btn-primary:hover {
+    color: #fff;
+    background: var(--seblak-red-dark);
+}
+.seblak-btn-outline {
+    border: 1px solid #fff;
+    border-radius: 999px;
+    padding: 9px 20px;
+    color: #fff;
+    font-weight: 700;
+}
+.seblak-btn-outline:hover {
+    color: var(--seblak-ink);
+    background: #fff;
+}
+.seblak-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 22px 0 34px;
+}
+.seblak-info-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    border: 1px solid #f1dfca;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(91, 35, 18, .06);
+}
+.seblak-info-icon {
+    display: grid;
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    border-radius: 14px;
+    color: var(--seblak-red);
+    background: #fff0df;
+    font-size: 1.35rem;
+}
+.seblak-info-card small {
+    display: block;
+    margin-bottom: 3px;
+    color: #8a7067;
+}
+.seblak-info-card strong {
+    color: var(--seblak-ink);
+}
+.seblak-section {
+    margin: 30px 0;
+}
+.seblak-section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 17px;
+}
+.seblak-section-heading h2,
+.seblak-howto h2 {
+    margin: 0;
+    color: var(--seblak-ink);
+    font-size: clamp(1.35rem, 2.2vw, 1.9rem);
+    font-weight: 850;
+}
+.seblak-section-heading p {
+    margin: 0;
+    color: #8a7067;
+}
+.seblak-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+.seblak-feature-card {
+    padding: 20px 16px;
+    border: 1px solid #f1dfca;
+    border-radius: 16px;
+    background: #fff;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(91, 35, 18, .05);
+}
+.seblak-feature-card > span {
+    display: inline-grid;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 10px;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--seblak-red);
+    background: #fff0df;
+    font-size: 1.45rem;
+}
+.seblak-feature-card h3 {
+    color: var(--seblak-ink);
+    font-size: 1rem;
+    font-weight: 800;
+}
+.seblak-feature-card p {
+    margin: 0;
+    color: #806d64;
+    font-size: .9rem;
+}
+.seblak-text-link {
+    color: var(--seblak-red);
+    font-weight: 700;
+    text-decoration: none;
+}
+.seblak-category-title {
+    margin: 20px 0 12px;
+    color: var(--seblak-red-dark);
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+.seblak-menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+.seblak-menu-card {
+    overflow: hidden;
+    border: 1px solid #f1dfca;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(91, 35, 18, .05);
+}
+.seblak-menu-image,
+.seblak-menu-placeholder {
+    display: grid;
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    place-items: center;
+    color: var(--seblak-red);
+    background: #fff0df;
+    font-size: 2rem;
+}
+.seblak-menu-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px;
+}
+.seblak-menu-detail strong {
+    color: var(--seblak-ink);
+}
+.seblak-menu-detail span {
+    color: var(--seblak-red);
+    font-weight: 800;
+}
+.seblak-stock-empty {
+    color: #a33;
+    font-weight: 700;
+}
+.seblak-menu-card.is-empty {
+    opacity: .65;
+}
+.seblak-empty-menu {
+    padding: 25px;
+    border: 1px dashed #e7c8a9;
+    border-radius: 14px;
+    color: #806d64;
+    background: #fff;
+    text-align: center;
+}
+.seblak-howto {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 25px;
+    margin-top: 35px;
+    padding: 25px;
+    border-radius: 18px;
+    color: #fff;
+    background: linear-gradient(120deg, #7c1c16, #b92a20);
+}
+.seblak-howto h2 {
+    color: #fff;
+}
+.seblak-howto p {
+    margin: 8px 0 0;
+    color: #ffe9d7;
+}
+.seblak-howto ol {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.seblak-howto li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+}
+.seblak-howto li span {
+    display: grid;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--seblak-red-dark);
+    background: #ffd28e;
+    font-weight: 900;
+}
+@media (max-width: 991px) {
+    .seblak-hero {
+        grid-template-columns: 1fr;
+    }
+    .seblak-hero-media {
+        order: -1;
+    }
+    .seblak-feature-grid,
+    .seblak-menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .seblak-howto {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 600px) {
+    .seblak-hero {
+        gap: 18px;
+        padding: 20px;
+    }
+    .seblak-hero-image {
+        border-width: 3px;
+    }
+    .seblak-info-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin: 15px 0 25px;
+    }
+    .seblak-feature-grid,
+    .seblak-menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+    .seblak-menu-image,
+    .seblak-menu-placeholder {
+        height: 115px;
+    }
+    .seblak-section-heading {
+        align-items: start;
+        flex-direction: column;
+    }
+    .seblak-howto {
+        padding: 20px;
+    }
+}
+
+/* ===== Logo "SP" (singkatan Seblak Prasmanan) ===== */
+.sp-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 36px;
+    height: 36px;
+    margin: 0 .5rem 0 .4rem;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #E0452E, #C8321E 55%, #751b16);
+    border: 2px solid rgba(255, 246, 233, .9);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .35);
+    color: #fff;
+    font-family: "Poppins", system-ui, sans-serif;
+    font-weight: 800;
+    font-size: .88rem;
+    letter-spacing: .02em;
+    line-height: 1;
+}
+
+/* Logo SP di sidebar: beri ruang kiri & sesuaikan tulisan agar tidak terpotong */
+.sidebar-brand .sp-logo { margin-left: .9rem; margin-right: .6rem; }
+.sidebar-brand .brand-text { font-size: 1.02rem; letter-spacing: .01em; }
